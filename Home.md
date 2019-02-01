@@ -1,1 +1,1 @@
-Welcome to the route-wizard wiki!
+https://www.yellowleaf.org/route-wizard/
